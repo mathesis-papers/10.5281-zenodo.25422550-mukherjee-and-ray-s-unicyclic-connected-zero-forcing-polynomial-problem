@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "95d1e66a364e2e6ef9939fa0834f5b240fb009af",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/Unicyclic/Polynomial.lean"
+      },
+      "lineage": "collected:mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial",
+      "scope": "in_scope",
+      "statement": "For every such graph,\n\\begin{equation}\n Z_C^G(x)=\\prod_{v\\in C}F_v+\n \\sum_A\\left(\\prod_{v\\in A\\setminus\\{v_0,v_{g+1}\\}}F_v\\right)\n       \\sum_{(a,b)\\in E(A)}F_{v_0}^a F_{v_{g+1}}^b ,\n\\end{equation}\nwhere each proper consecutive set of the indicated sizes occurs once.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mukherjee and Ray’s unicyclic connected zero forcing polynomial problem: Extending Levinstein and Ma–Zhang",
+      "toolchain": null,
+      "version": 1,
+      "work": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial:1:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "95d1e66a364e2e6ef9939fa0834f5b240fb009af",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/Unicyclic/Polynomial.lean"
+      },
+      "lineage": "collected:mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial",
+      "scope": "in_scope",
+      "statement": "Among unicyclic graphs of order $n$ with $1\\le p\\le n-3$ leaves,\na least polynomial exists exactly when $p=1$. A greatest polynomial\nexists exactly when $p=1$ and $n\\le6$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mukherjee and Ray’s unicyclic connected zero forcing polynomial problem: Extending Levinstein and Ma–Zhang",
+      "toolchain": null,
+      "version": 1,
+      "work": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "95d1e66a364e2e6ef9939fa0834f5b240fb009af",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/Unicyclic/Polynomial.lean"
+      },
+      "lineage": "collected:mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial",
+      "scope": "in_scope",
+      "statement": "For one leaf the coefficients are unimodal. For every $n\\ge7$ two\none-leaf graphs of order $n$ have coefficients that cross at least twice.\nThis can also occur for different positive leaf counts.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mukherjee and Ray’s unicyclic connected zero forcing polynomial problem: Extending Levinstein and Ma–Zhang",
+      "toolchain": null,
+      "version": 1,
+      "work": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial"
+    }
+  ]
+}

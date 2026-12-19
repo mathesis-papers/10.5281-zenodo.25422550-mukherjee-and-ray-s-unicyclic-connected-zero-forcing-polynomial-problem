@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 71610,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e64b867051b9f24d4821e935e65d86b9939bf8fd76e2694ce918837582e28554",
+      "sha256": "e64b867051b9f24d4821e935e65d86b9939bf8fd76e2694ce918837582e28554"
+    },
+    "source": {
+      "bytes": 8462,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "53ae5f90e77160e1d01be974a2014008de332e3695b63d8b95fc01c1517b904f",
+      "sha256": "53ae5f90e77160e1d01be974a2014008de332e3695b63d8b95fc01c1517b904f"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Mukherjee and Ray’s Problem 5.2 (arXiv:2611.10985v1, §5, p. 21) by a cycle gap test for the connected zero forcing polynomial of every unicyclic graph and a classification of its extrema, extending Levinstein’s tadpole formula (Theorem 2, 26 November 2026) and the five-vertex obstruction of Ma and Zhang (Corollary 6, 23 November 2026). At fixed order and leaf count, neither coefficientwise extremum exists with two or more leaves. With one leaf a least polynomial always exists and a greatest exists exactly up to order six.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "95d1e66a364e2e6ef9939fa0834f5b240fb009af",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/Unicyclic/Polynomial.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 71610,
+      "sha256": "e64b867051b9f24d4821e935e65d86b9939bf8fd76e2694ce918837582e28554",
+      "url": "/api/v1/collected-papers/mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T16:31:34.866037236Z",
+    "record": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial",
+    "repository_name": "10.5281-zenodo.25422550-mukherjee-and-ray-s-unicyclic-connected-zero-forcing-polynomial-problem",
+    "source": {
+      "bytes": 8462,
+      "sha256": "53ae5f90e77160e1d01be974a2014008de332e3695b63d8b95fc01c1517b904f",
+      "url": "/api/v1/collected-papers/mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial/files/source?version=1"
+    },
+    "title": "Mukherjee and Ray’s unicyclic connected zero forcing polynomial problem: Extending Levinstein and Ma–Zhang",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T16:31:34.866037236Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial"
+  }
+}

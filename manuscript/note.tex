@@ -1,0 +1,263 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Mukherjee and Ray's unicyclic connected zero forcing polynomial problem: extending Levinstein and Ma-Zhang},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Graph polynomials; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Mukherjee and Ray's unicyclic\\
+connected zero forcing polynomial problem\\[4pt]\large Extending Levinstein and Ma--Zhang}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Mukherjee and Ray's Problem~5.2 (arXiv:2611.10985v1,
+\S5, p.~21) by a cycle gap test for the connected zero forcing polynomial of
+every unicyclic graph and a classification of its extrema, extending
+Levinstein's tadpole formula \cite[Theorem~2, 26 November 2026]{L}
+and the five-vertex obstruction of Ma and Zhang
+\cite[Corollary~6, 23 November 2026]{MZ}.
+At fixed order and leaf count, neither coefficientwise extremum exists
+with two or more leaves. With one leaf a least polynomial always exists
+and a greatest exists exactly up to order six.
+\end{abstract}
+
+\section{Counting by the selected arc}
+\lq\lq Determine the connected zero forcing polynomial of a unicyclic graph.''
+This first part of Problem~5.2 in \cite[v1, p.~21]{MR} recurs in
+\cite[v4, Problem~6.6, p.~23]{MR}. We count by the intersection of
+the initial set with the unique cycle.
+
+Let $G$ be a finite connected simple graph with a unique cycle $C$ of
+length $m$. Starting with $S$ colored, a colored vertex can force its
+unique uncolored neighbor to become colored. If $G[S]$ is connected
+and successive forces can color all of $G$, call $S$ a connected forcing
+set. We seek $Z_C^G(x)=\sum_S x^{|S|}$ over these sets, with the
+subscript denoting connectivity. Write $z_d(G)$ for its coefficient of $x^d$.
+Brimkov \cite[Lemmas 5--8 and Theorem~4]{B} analyzes omitted segments to
+minimize size. To count every size we must also know whether a branch
+at either end of the selected arc prevents a force into the gap.
+
+Delete the cycle edges. Each remaining tree has exactly one cycle vertex,
+since two joined off the cycle would give another cycle. Root each tree
+at its cycle vertex. Write $D_v$ for the children of
+$v$ and $T_v$ for the subtree at $v$. Call $T_v$ a path if each vertex
+in it has at most one child, allowing a singleton. From the leaves up set
+\begin{equation}\label{states}
+ F_v^0=x\prod_{u\in D_v} F_u,\qquad
+ F_v^1=x\sum_{\substack{u\in D_v\\ T_u\ \mathrm{a\ path}}}
+            \prod_{w\in D_v\setminus\{u\}} F_w,\qquad F_v=F_v^0+F_v^1 .
+\end{equation}
+Empty products are one and empty sums are zero. Both states select $v$.
+State zero selects all children. State one omits a single child together
+with its whole path.
+
+\newpage
+\section{The gap test}
+Fix an orientation of $C$. For a proper consecutive set $A$ of $2$ to
+$m-1$ cycle vertices, read the complementary gap in this orientation as
+\[
+       v_0,\ v_1,\ldots,v_g,\ v_{g+1},\qquad g=m-|A|.
+\]
+Here $v_0,v_{g+1}$ belong to $A$ and the $g$ intermediate vertices
+lie outside $A$. For endpoint states $(a,b)\in\{0,1\}^2$, mark position
+$0$ if $a=1$, position $g+1$ if $b=1$, and each intermediate position
+$i$ with $D_{v_i}\ne\varnothing$. Let $E(A)$ consist of the pairs for
+which every $T_{v_i}$, $1\le i\le g$, is a path and no two marked
+positions differ by more than one. Distances here are along the displayed
+list, even when the endpoints are adjacent on the selected arc.
+
+\begin{theorem}\label{main}
+For every such graph,
+\begin{equation}\label{sum}
+ Z_C^G(x)=\prod_{v\in C}F_v+
+ \sum_A\left(\prod_{v\in A\setminus\{v_0,v_{g+1}\}}F_v\right)
+       \sum_{(a,b)\in E(A)}F_{v_0}^a F_{v_{g+1}}^b ,
+\end{equation}
+where each proper consecutive set of the indicated sizes occurs once.
+\end{theorem}
+
+\begin{proof}
+A connected set meeting at most one cycle vertex lies in one rooted
+component. Even after that component is colored, its root has two
+uncolored cycle neighbors and there is no way out. Thus a connected
+forcing set meets the cycle at least twice. A simple path between distinct
+cycle vertices cannot detour through an attached tree, so the
+selected cycle vertices form the full cycle or a single proper arc.
+Every selected vertex off the cycle must have its parent selected.
+
+Consequently, an unselected child has its whole subtree uncolored.
+Two such children of the same vertex are impossible, even at an
+unselected vertex. The first force into either subtree would have to
+come from their common parent while both children were uncolored.
+Thus each omitted subtree is a path, and this also holds at every
+omitted cycle root. In a selected rooted subtree the choices at included
+children are independent subject to this rule. They occupy disjoint
+vertex sets, so sizes add. Splitting by the omitted child, if any, gives
+exactly \eqref{states}.
+
+For a proper arc a mark means that the corresponding vertex has an
+initially uncolored child. Suppose positions $i<j$ are marked and
+$j-i\ge2$. Take the union of all trees strictly between them in the list
+and one uncolored child subtree at each of $v_i,v_j$. This union is
+initially uncolored. The only outside neighbors are $v_i,v_j$, each
+adjacent to both a child and an intervening cycle vertex in the union.
+Neither can make the first force into it. This proves necessity.
+
+Conversely, each unmarked vertex reached from the left can force the next
+uncolored cycle vertex, since its other cycle neighbor and all its children
+are colored. The same holds from the right. With no marks one sweep
+suffices. Otherwise sweep up to and including the first mark from the
+left and the last mark from the right, stopping if already colored.
+These marks coincide or are consecutive, so the sweeps cover the gap.
+Once the cycle is colored, including in the full-cycle case, each
+remaining path can be forced from its parent outwards. The choices give
+a connected set by parent closure. The cycle intersection, endpoint
+states and rooted restrictions are recovered from the set itself, so
+the products and sums in \eqref{sum} count it exactly once.
+\end{proof}
+
+\newpage
+\section{Which extremal polynomials exist?}
+Fix the order $n$ and number $p$ of leaves.
+Compare polynomials coefficient by coefficient. A least polynomial must
+attain every coefficient minimum simultaneously, and similarly for a
+greatest polynomial. We extend the case $(n,p)=(5,2)$ of
+\cite[Corollary~6]{MZ} to the entire range in Problem~5.2.
+
+\begin{theorem}\label{ext}
+Among unicyclic graphs of order $n$ with $1\le p\le n-3$ leaves,
+a least polynomial exists exactly when $p=1$. A greatest polynomial
+exists exactly when $p=1$ and $n\le6$.
+\end{theorem}
+\begin{proof}
+Let $r$ cycle vertices have children. Then $z_{n-1}=p+m-r$.
+Indeed, omitting one vertex permits forcing whenever the rest is
+connected \cite[Theorem~7.2(3)]{T}, \cite[Proposition~4(2)]{BDS}.
+The deletable vertices are the
+leaves and the bare cycle vertices, since every other vertex separates
+a descendant from the rest.
+
+\smallskip\noindent\emph{Two or more leaves.}
+Since $m\le n-p$ and $r\ge1$, a greatest polynomial requires
+$m=n-p$ and $r=1$. Attaching all leaves to one cycle vertex attains
+this bound and is the unique possibility up to isomorphism. That vertex
+must be selected with at least $p-1$ leaves and a second cycle vertex,
+so $z_p=0$. Instead put $p-1$ leaves at $u$ and one at a cycle neighbor
+$v$. Select $u$, its other cycle neighbor and $p-2$ leaves at $u$.
+The marks at $u,v$ are consecutive, so this set of size $p$ forces.
+
+A least polynomial requires $m-r=\max(0,3-p)$, since $r\le p$ and
+we can distribute $p$ leaves over $\min(p,3)$ vertices of a triangle, using each and subdividing one edge off the triangle as needed.
+For $p\ge3$ every cycle vertex then has descendants. Omit one leaf
+below each of three different cycle vertices. Their parents are distinct,
+so the connected remainder forces all three. For $p=2$ the cycle must be
+a triangle with two attached paths. Omit the bare vertex and both leaves.
+If a path has length at least two, at most one endpoint is marked.
+If both lengths are one, select just the bare vertex and one other
+triangle vertex, giving consecutive marks. In every case $z_{n-3}>0$.
+
+Yet take a triangle, join one vertex to a hub by a path of length
+$n-p-3$ (identify them at length zero), and attach all $p$ leaves to
+the hub. The hub must be selected since two omitted children are
+impossible. Connectivity requires the whole joining path and at least
+two cycle vertices in a forcing set. At most one leaf and one cycle
+vertex can be missing, so $z_{n-3}=0$. This excludes a least polynomial.
+
+\smallskip\noindent\emph{One leaf.}
+There can be only one attached path, of length $L=n-m$. Put
+$Q=1+x+\cdots+x^L$. Levinstein's formula \cite[Theorem~2(2)]{L} reads
+\begin{equation}\label{tail}
+ Z_C^G(x)=x^m Q+\sum_{k=2}^{m-1}x^k(m-k+kQ).
+\end{equation}
+Indeed there is at most one mark. Of the $m$ proper arcs of size $k$,
+exactly $k$ contain the attachment vertex and allow any path prefix.
+\newpage
+For $2\le d<m$ we have $z_d=m+\sum_{j=1}^L h(d-j)$, where
+$h(t)=t$ for $t\ge2$ and zero otherwise. These coefficients are
+nondecreasing. From degree $m$ onward each summand of \eqref{tail}
+has nonincreasing coefficients. Since $z_{n-1}=m$, all coefficients
+from $2$ through $n-1$ are at least $m$. For $m=3$ they all equal
+three, giving the least polynomial.
+
+A greatest polynomial must have $m=n-1$ to maximize $z_2$. For
+$n\ge7$ the choices $m=n-1,n-2$ give respectively $n+2,n+3$ in
+degree four by \eqref{tail}, excluding this candidate. For $n=4$ there
+is one graph. For $n=5$ the triangle is least and only one other
+choice exists. At $n=6$ the vectors from degrees two through five for
+$m=4,5$ are $(4,6,6,4)$ and $(5,7,8,5)$, so the latter is greatest.
+\end{proof}
+
+\begin{corollary}
+For one leaf the coefficients are unimodal. For every $n\ge7$ two
+one-leaf graphs of order $n$ have coefficients that cross at least twice.
+This can also occur for different positive leaf counts.
+\end{corollary}
+\begin{proof}
+The two monotonicity intervals above give a mode at $m-1$ or $m$.
+The same pair $m=n-1,n-2$ has differences $1,-1,1$ at degrees
+$2,4,n-1$. For different counts compare the four-cycle with a two-edge
+tail to a triangle with one leaf per vertex. The latter has polynomial
+$x^3(1+x)^3+3x^2(2x+x^2)$ by \eqref{sum}, since a proper arc
+has two selected roots. At least one of their leaves must be selected,
+giving $2x+x^2$ for each of the three arcs. The differences in degrees
+$2,3,5$ are $4,-1,1$.
+\end{proof}
+
+These examples address \cite[v4, Problem~6.7]{MR}. Levinstein
+\cite[Theorem~2(3)]{L} answered the log-concavity question
+\cite[v2, Problem~6.2, p.~25]{MR} negatively. For $m\ge5,L\ge2$
+the first three positive coefficients are $m,m+2,m+5$, with
+$(m+2)^2-m(m+5)=4-m<0$. Unimodality for arbitrary unicyclic graphs
+\cite[v4, Problem~6.6]{MR} remains undecided here.
+
+\paragraph{Formal scope.}
+The Lean theorem \href{https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/Unicyclic/Polynomial.lean#L968}{\texttt{result} in \texttt{Polynomial.lean}}
+proves \eqref{sum} for every natural degree and every simple tour of the unique cycle.
+\href{https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/Unicyclic/NativeForest.lean}{\texttt{NativeForest.lean}} gives the rooted
+decomposition. The two states are defined in \href{https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/Unicyclic/RootedEnumeration.lean}{\texttt{RootedEnumeration.lean}}.
+The counted subsets are defined by
+\href{https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/ConnectedForcingCrossingRefutation.lean}{\texttt{coefficient}}.
+Theorem~2 and Corollary~3 have written proofs.
+A separate \href{https://github.com/the-omega-institute/trureturing/blob/95d1e66a364e2e6ef9939fa0834f5b240fb009af/D5/S3/Combinatorics/Graph/ZeroForcing/UnicyclicLogConcavityRefutation.lean}{Lean theorem}
+disproves log-concavity with nine vertices and $(z_4,z_5,z_6)=(4,7,18)$.
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{L} S. Levinstein, \emph{Connected zero forcing polynomials of unicyclic graphs
+are not always log-concave} (2026), \href{https://doi.org/10.5281/zenodo.24572283}{doi:10.5281/zenodo.24572283}.
+\bibitem{MZ} H. Ma and W. Zhang, \emph{Three-leaf counterexamples to Mukherjee
+and Ray's connected-forcing crossing question} (2026),
+\href{https://doi.org/10.5281/zenodo.24477547}{doi:10.5281/zenodo.24477547}.
+\bibitem{MR} S. Mukherjee and P. Ray, \emph{On the connected zero forcing
+polynomial of finite trees}, \href{https://arxiv.org/abs/2611.10985v1}{arXiv:2611.10985v1},
+\href{https://arxiv.org/abs/2611.10985v2}{v2} and
+\href{https://arxiv.org/abs/2611.10985v4}{v4} (2026).
+\bibitem{B} B. Brimkov, \emph{Complexity and computation of connected
+zero forcing}, \href{https://arxiv.org/abs/1607.00658v1}{arXiv:1607.00658v1} (2016).
+\bibitem{T} B. Brimkov, \href{https://repository.rice.edu/server/api/core/bitstreams/c29c77d5-534a-4c5d-bd83-09121784af53/content}{\emph{Graph Coloring, Zero Forcing, and Related Problems}},
+PhD thesis, Rice University (2017).
+\bibitem{BDS} B. Brimkov, R. Davila and H. Schuerger, \emph{Connected
+forcing density and related problems},
+\href{https://arxiv.org/abs/2507.11194v1}{arXiv:2507.11194v1} (2025).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+
