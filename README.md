@@ -5,13 +5,15 @@
 We answer Mukherjee and Ray’s Problem 5.2 (arXiv:2611.10985v1, §5, p. 21) by a cycle gap test for the connected zero forcing polynomial of every unicyclic graph and a classification of its extrema, extending Levinstein’s tadpole formula (Theorem 2, 26 November 2026) and the five-vertex obstruction of Ma and Zhang (Corollary 6, 23 November 2026). At fixed order and leaf count, neither coefficientwise extremum exists with two or more leaves. With one leaf a least polynomial always exists and a greatest exists exactly up to order six.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25422551](https://doi.org/10.5281/zenodo.25422551)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25422550](https://doi.org/10.5281/zenodo.25422550)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Mukherjee and Ray’s unicyclic connected zero forcing polynomial problem: Extending Levinstein and Ma–Zhang. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial?version=1
+Haobo Ma, Wenlin Zhang (2026). Mukherjee and Ray’s unicyclic connected zero forcing polynomial problem: Extending Levinstein and Ma–Zhang. Mathesis, version 1. https://doi.org/10.5281/zenodo.25422551
 
 ## Statement progress
 
